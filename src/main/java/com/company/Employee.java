@@ -27,7 +27,7 @@ public class Employee {
 
     public double calculateBonus() {
         if (monthlySalary < 100000) {
-            return monthlySalary * 0.20;
+            return monthlySalary * 0.10;
         }
         return monthlySalary * 0.15;
     }
